@@ -1,0 +1,28 @@
+{
+  "id": "calico",
+  "name": "三花短毛貓",
+  "sprite_scale": 2,
+  "frames": [
+    "frames/frame_00.png", "frames/frame_01.png", "frames/frame_02.png", "frames/frame_03.png",
+    "frames/frame_04.png", "frames/frame_05.png", "frames/frame_06.png", "frames/frame_07.png",
+    "frames/frame_08.png", "frames/frame_09.png", "frames/frame_10.png", "frames/frame_11.png",
+    "frames/frame_12.png", "frames/frame_13.png", "frames/frame_14.png", "frames/frame_15.png",
+    "frames/frame_16.png", "frames/frame_17.png", "frames/frame_18.png", "frames/frame_19.png",
+    "frames/frame_20.png", "frames/frame_21.png"
+  ],
+  "animations": {
+    "idle": { "frames": [4, 5, 4], "fps": 1.3 },
+    "walk": { "frames": [0, 1, 2, 3], "fps": 10.5 },
+    "groom": { "frames": [4, 6, 6, 6, 4], "fps": 1.7 },
+    "look": { "frames": [4, 7, 7, 7, 4], "fps": 0.9 },
+    "curl": { "frames": [8, 9], "fps": 1.5 },
+    "sleep": { "frames": [9, 9, 9, 10, 10, 10], "fps": 0.42 },
+    "stretch": { "frames": [9, 11, 11], "fps": 1.5 },
+    "stalk": { "frames": [12], "fps": 1.0 },
+    "pounce": { "frames": [12, 13, 13, 12], "fps": 10.0 },
+    "play": { "frames": [4, 14, 4, 14], "fps": 5.4 },
+    "eat": { "frames": [15, 15, 4, 15], "fps": 2.2 },
+    "petted": { "frames": [16, 17, 16, 17], "fps": 4.4 },
+    "chin_scratch": { "frames": [18, 19, 20, 21, 20, 19], "fps": 5.8 }
+  }
+}

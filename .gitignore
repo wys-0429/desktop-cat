@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.scratch_*/
+/DesktopOrangeCat/
+
+# Superseded audio drafts kept in the local workspace
+/assets/sounds/meow_british_source.wav
+/assets/sounds/meow_cute*
+/assets/sounds/meow_food.wav
+/assets/sounds/meow_happy.wav
+/assets/sounds/meow_real.wav
+/assets/sounds/meow_short.wav
